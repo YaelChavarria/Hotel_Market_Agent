@@ -1,17 +1,18 @@
-# Agente de Análisis de Mercado Hotelero del Caribe Mexicano
+# Mexican Caribbean Hotel Market Agent
 
-Proyecto en Python y LangChain que implementa un agente basado en el patrón
-ReAct para consultoría hotelera exclusivamente en el estado de Quintana Roo.
+A Python and LangChain project that implements a ReAct agent for hotel market analysis in Quintana Roo, Mexico.
 
-## Requisitos
+The project explores how a domain-specific conversational interface can support questions about hotel-market indicators without presenting itself as a replacement for official data or professional advice.
+
+## Requirements
 
 - Python 3.10 o superior
 - Git
-- Una clave de API de OpenAI
+- An OpenAI API key
 
-## Instalación rápida
+## Quick start
 
-### 1. Crear y activar un entorno virtual
+### 1. Create and activate a virtual environment
 
 Windows PowerShell:
 
@@ -27,16 +28,16 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 2. Instalar dependencias
+### 2. Install dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 3. Configurar variables de entorno
+### 3. Configure environment variables
 
-Copia `.env.example` como `.env` y reemplaza la clave:
+Copy `.env.example` to `.env` and add your key:
 
 ```dotenv
 OPENAI_API_KEY=sk-proj-tu_clave_real
@@ -45,19 +46,25 @@ OPENAI_TEMPERATURE=0
 LANGCHAIN_VERBOSE=false
 ```
 
-### 4. Ejecutar
+### 4. Run the agent
 
 ```bash
 python main.py
 ```
 
-Consulta personalizada:
+Custom query:
 
 ```bash
 python main.py "Analiza ocupación, ADR y RevPAR de Cancún para 2026"
 ```
 
-## Git
+## Example question
+
+```text
+Analyze occupancy, ADR, and RevPAR for Cancun in 2026.
+```
+
+## Project notes
 
 ```bash
 git init -b main
@@ -65,7 +72,4 @@ git add .
 git commit -m "feat: create Mexican Caribbean hotel market agent"
 ```
 
-## Aviso
-
-Las herramientas incluidas utilizan datos simulados y no deben emplearse como
-fuente oficial para decisiones de inversión o revenue management.
+The included tools use simulated data. This project must not be used as an official source for investment or revenue-management decisions.
